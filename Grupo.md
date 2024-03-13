@@ -1,4 +1,3 @@
-# Grupo
 ## Gustavo Galhardo Rodrigues - RA 10403091
 * Idade: 19
 * Experiencia: Sem
