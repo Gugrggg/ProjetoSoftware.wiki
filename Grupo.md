@@ -19,5 +19,15 @@ Como um estudante apaixonado por Ciência da Computação, estou ansioso para ap
 # Thiago Aredes de Carvalho Siqueira - RA: 10390176
 ## Minicurrículo
 
+Olá, Me chamo Thiago Aredes de Carvalho Siqueira, estudante de Ciência da Computação de 23 anos, já com quatro semestres concluídos. 
+Sou fluente em Ingles e Português, apaixonado por aprender e aberto a novos desafios.
+Tenho conhecimento básico em linguagens como Python, C e Java, além de habilidades em operação de computadores e softwares de escritório. 
+Ansioso por aplicar meu conhecimento em projetos práticos, acredito que minha capacidade de aprendizado rápido me permite adaptar-me a novos ambientes e contribuir significativamente para futuras pesquisas e trabalhos.
+
+
+
+
+
+
 
 
