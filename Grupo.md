@@ -2,8 +2,10 @@
 ## Minicurrículo
 * Idade: 19
 * Experiencia: TAG Laminados
-* Faculdade: 4 semestre
 * Cursos: 4 de Python, 2 SQL e 1 de Arquitetura de Computadores
+* Graduação em andamento em Ciência da Computação, 4º semestre
+* Universidade Presbiteriana Mackenzie, São Paulo, Brasil
+Sou um estudante dedicado da área de tecnologia, sempre buscando expandir seus conhecimentos e aplicar o que aprende em projetos práticos e situações do mundo real.Estou sempre aberto a novas oportunidades de aprendizado e colaboração em projetos que desafiem suas habilidades e contribuam para meu crescimento profissional.
 
 # Hao Yue Zheng - RA: 10408948
 ## Minicurrículo
