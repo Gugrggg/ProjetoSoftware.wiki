@@ -16,7 +16,7 @@ Em termos de idiomas, sou fluente em Chinês e Português. Mantenho sempre a pai
 Como um estudante apaixonado por Ciência da Computação, estou ansioso para aplicar meu conhecimento técnico e habilidades em projetos práticos para aprimorar minhas capacidades através da prática. Acredito que minha formação técnica e minha capacidade de aprender rapidamente me permitem adaptar-me rapidamente a novos ambientes e contribuir para o meu trabalho e pesquisas futuras.
 
 
-# Thiago aredes de carvalho siqueira - RA: 10390176
+# Thiago Aredes de Carvalho Siqueira - RA: 10390176
 ## Minicurrículo
 
 
