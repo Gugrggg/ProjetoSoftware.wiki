@@ -12,5 +12,5 @@ Estabelecimento que recebe pedidos, prepara a comida e a disponibiliza para entr
 ## Entregador
 Pessoa responsável por coletar pedidos nos restaurantes e entregá-los aos clientes.
 
-## Administrador do Sistema
-Gerencia usuários, restaurantes e entregadores cadastrados no sistema.
+
+
