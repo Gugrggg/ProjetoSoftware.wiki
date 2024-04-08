@@ -16,6 +16,6 @@
 
 ## Fluxo Principal - Rastrear Pedido
 
-![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/6065dbad-63a7-451b-b446-b03e8d989999)
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/c2c1b6af-2afe-4ab3-afe3-4c5adca87916)
 
 
