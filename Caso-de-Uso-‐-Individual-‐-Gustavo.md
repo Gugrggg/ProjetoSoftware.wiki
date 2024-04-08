@@ -3,7 +3,7 @@
 
 ## Gustavo Galhardo Rodrigues - 10403091
 
-1. Identificador: Poderia ser um número único que sequencia os casos de uso, como "UC003", considerando que o "UC002" já foi usado.
+1. Identificador: UC003
 2. Nome: Rastrear Pedido
 3. Atores: Clientes
 4. Sumário: Este caso de uso permite que o cliente acompanhe o status atual do seu pedido em tempo real até a entrega.
@@ -13,3 +13,7 @@
 8. Pós-condição: O cliente tem informações atualizadas sobre o status do pedido.
 9. Pontos de Inclusão: Pode ser vinculado a casos de uso como "Fazer Pedido" e "Receber Pedido".
 10. Pontos de Extensão: Pode ser estendido com "Cancelar Pedido" se o cliente decidir cancelar após rastrear o pedido.
+
+## Fluxo Principal
+
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/0f421fdc-e8eb-4f90-97df-b2f85698ff4b)
