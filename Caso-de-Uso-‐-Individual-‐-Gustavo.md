@@ -18,4 +18,9 @@
 
 ![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/c2c1b6af-2afe-4ab3-afe3-4c5adca87916)
 
+## Fluxo Alternativo - Rastrear Pedido
+
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/6f1c6607-d995-4a81-92a5-f35c277b4633)
+
+
 
