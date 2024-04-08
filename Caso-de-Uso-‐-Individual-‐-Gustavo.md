@@ -30,7 +30,10 @@
 
 ![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/56b69a19-9d57-4131-9769-b44813a8480a)
 
+## Caso de Uso em Figma
 
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/5a555596-5244-45bd-8be0-388f54cfc691)
 
+https://www.figma.com/file/Q05LqN8Txbud1zvbDBODnA/Untitled?type=design&node-id=0%3A1&mode=design&t=NHRFQcIbY74sBMIc-1
 
 
