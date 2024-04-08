@@ -26,6 +26,11 @@
 
 ![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/03b550d0-9eaa-49ac-8b62-60fb399f6aa1)
 
+## Regras de Negócio Casos de Uso - Rastrear Pedido
+
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/56b69a19-9d57-4131-9769-b44813a8480a)
+
+
 
 
 
