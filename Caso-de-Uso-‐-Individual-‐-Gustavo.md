@@ -14,6 +14,6 @@
 9. Pontos de Inclusão: Pode ser vinculado a casos de uso como "Fazer Pedido" e "Receber Pedido".
 10. Pontos de Extensão: Pode ser estendido com "Cancelar Pedido" se o cliente decidir cancelar após rastrear o pedido.
 
-## Fluxo Principal
+## Fluxo Principal - Rastrear Pedido
 
 ![image](https://github.com/Gugrggg/ProjetoSoftware/assets/124708512/0f421fdc-e8eb-4f90-97df-b2f85698ff4b)
