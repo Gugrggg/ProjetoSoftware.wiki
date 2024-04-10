@@ -54,3 +54,6 @@ O endereço de entrega deve estar dentro da área de atendimento do restaurante.
 
 
 
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/95978579-c53c-4c49-b120-11a2e3142ac9)
+
+https://www.figma.com/file/jdspyKtPrBYY1g4S1PJC0n/Untitled?type=design&node-id=0%3A1&mode=design&t=8dkbEaRnyqN1mWmp-1
