@@ -49,4 +49,9 @@ Regras de Negocio
 
 ![Capturar33](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/94ca4faf-ba24-4a57-8f85-7bee0b6e7aee)
 
+Caso de Uso em Figma - Receber Pedido
+
+![Capturar44](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/55f71cb8-4ac9-42f8-90df-4d3fe7e0870d)
+
+https://www.figma.com/file/g0rUqBfonoLTvYV0lJg4iD/Untitled?type=design&mode=design&t=gf0XSf7T8Zu0zzGr-0
 
