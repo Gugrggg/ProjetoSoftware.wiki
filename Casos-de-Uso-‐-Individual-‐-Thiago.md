@@ -1,0 +1,31 @@
+1. Identificador e Nome: UC0001 - Receber Pedido
+
+2. Atores: Funcionário do Restaurante
+
+3. Sumário: Este caso de uso permite que o funcionário do restaurante receba e processe pedidos feitos pelos clientes através da plataforma online. Ele envolve a visualização dos pedidos recebidos, a confirmação da disponibilidade dos itens solicitados, o preparo dos alimentos e a atualização do status do pedido para notificar o cliente sobre o progresso da entrega.
+
+4. Complexidade: Média (a complexidade pode variar dependendo do volume de pedidos e da necessidade de coordenação entre a cozinha e a equipe de entrega).
+
+5. Regras de Negócio: O funcionário do restaurante deve estar logado na plataforma de gerenciamento de pedidos. Os itens solicitados devem estar disponíveis no estoque do restaurante. O tempo estimado para a preparação do pedido deve ser comunicado ao cliente.
+
+6. Pré-condições:
+
+O funcionário do restaurante está autenticado na plataforma de gerenciamento de pedidos.
+O restaurante está aberto para receber pedidos.
+
+7. Pós-condição:
+
+O pedido é marcado como recebido e processado no sistema.
+Os itens são preparados de acordo com as especificações do cliente.
+O status do pedido é atualizado para refletir o progresso da preparação e entrega.
+
+8. Pontos de Inclusão:
+
+Visualizar Pedidos: O funcionário do restaurante pode visualizar todos os pedidos recebidos em tempo real.
+Confirmar Disponibilidade de Itens: Antes de iniciar a preparação, o funcionário verifica se todos os itens solicitados estão disponíveis.
+Atualizar Status do Pedido: O funcionário atualiza o status do pedido conforme avança na preparação e entrega dos alimentos.
+
+9. Pontos de Extensão:
+
+Cancelar Pedido: Em casos excepcionais, o funcionário pode precisar cancelar um pedido devido a problemas de estoque ou outros contratempos.
+Atualizar Tempo Estimado de Entrega: Se houver atrasos na preparação ou entrega, o funcionário pode atualizar o cliente sobre o novo tempo estimado de entrega.
