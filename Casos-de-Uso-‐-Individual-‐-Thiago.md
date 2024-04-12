@@ -37,3 +37,16 @@ Fluxo Principal
 
 ![Capturar](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/363383e4-b5c9-49cc-9e61-5fbef6966402)
 
+Fluxo Alternativo
+
+![Capturar11](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/00548460-76e4-4d20-bfe8-05b0b64d2e3e)
+
+Fluxo de Exceção
+
+![Capturar22](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/1aecca45-8425-4a20-b9f6-8c515ae4234a)
+
+Regras de Negocio
+
+![Capturar33](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/94ca4faf-ba24-4a57-8f85-7bee0b6e7aee)
+
+
