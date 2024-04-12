@@ -1,3 +1,5 @@
+
+
 1. Identificador e Nome: UC0001 - Receber Pedido
 
 2. Atores: Funcionário do Restaurante
@@ -29,3 +31,9 @@ Atualizar Status do Pedido: O funcionário atualiza o status do pedido conforme 
 
 Cancelar Pedido: Em casos excepcionais, o funcionário pode precisar cancelar um pedido devido a problemas de estoque ou outros contratempos.
 Atualizar Tempo Estimado de Entrega: Se houver atrasos na preparação ou entrega, o funcionário pode atualizar o cliente sobre o novo tempo estimado de entrega.
+
+
+Fluxo Principal
+
+![Capturar](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/363383e4-b5c9-49cc-9e61-5fbef6966402)
+
