@@ -17,6 +17,9 @@ Categoria de Cozinha: Classificação da comida oferecida pelo restaurante, pode
 ## Associações entre as classes
 
 Cliente - Pedido: Um cliente faz pelo menos um pedido (1...*), e cada pedido é feito por um cliente (1).
+
 Pedido - Item do Pedido: Um pedido contém um ou mais itens do pedido (1...*), e cada item do pedido está contido em um pedido (1).
+
 Item do Pedido - Restaurante: Um item do pedido é produzido por um restaurante (1), e um restaurante produz muitos itens do pedido (1...*).
+
 Restaurante - Categoria de Cozinha: Um restaurante pertence a uma categoria de cozinha (1), e uma categoria de cozinha pode estar associada a muitos restaurantes (1...*).
