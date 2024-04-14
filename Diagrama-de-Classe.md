@@ -5,13 +5,21 @@
 ## Dicionário do modelo
 
 Cliente: Um indivíduo que usa o serviço. Eles escolhem itens do cardápio e fazem um pedido. Eles podem pagar por um pedido e fazer uma avaliação.
+
 Cardápio: Conjunto de opções de comida disponíveis para o cliente. Contém pratos principais e sobremesas.
+
 Pedido: Uma transação comercial em que o cliente solicita itens do cardápio. Está contido em um item do pedido e está associado a um pagamento.
+
 Entregador: A pessoa que entrega o pedido ao cliente. Eles recebem uma avaliação do cliente.
+
 Item do Pedido: Detalhes específicos dos itens que foram pedidos, produzidos pelo restaurante.
+
 Prato Principal: Um tipo de item de comida que pode ser escolhido no cardápio.
+
 Sobremesa: Um tipo de item de comida que é considerado um prato doce para ser consumido após o prato principal.
+
 Restaurante: O local onde a comida é produzida e de onde o pedido é enviado.
+
 Categoria de Cozinha: Classificação da comida oferecida pelo restaurante, pode ser parte de muitos restaurantes e ter muitos itens associados a ela.
 
 ## Associações entre as classes
