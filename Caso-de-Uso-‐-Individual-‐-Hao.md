@@ -34,20 +34,28 @@ O endereço de entrega deve estar dentro da área de atendimento do restaurante.
 
 **Fluxo Principal**
 
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/ea8f9765-47b2-4d0e-afcc-826bda3174a8)
 
 
 **Fluxo Alternativo** 
+
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/15d0183e-1038-45fb-bf23-9712d99201ad)
 
 
 
 
 **Fluxo de Exceção** 
 
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/607611aa-d020-40eb-a4b1-25b272030a64)
+
 
 
 
 
 **Regras de Negócio Casos de Uso**
+
+
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/07e26c7e-94dc-4187-98f7-fbf9d1e86e91)
 
 
 
