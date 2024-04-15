@@ -4,9 +4,9 @@
 
 **3.Atores:** Clientes
 
-**4.Sumário:** O caso de uso "Fazer Pedido" permite que o cliente escolha itens de um menu em um restaurante selecionado, adicione-os ao carrinho, confirme os detalhes do pedido, selecione uma forma de pagamento e finalize a compra.
+**4.Sumário:** Permite que o cliente escolha itens de um menu em um restaurante selecionado, adicione-os ao carrinho, confirme os detalhes do pedido, selecione uma forma de pagamento e finalize a compra
 
-**5. Complexidade:** Média (a complexidade pode variar dependendo das opções disponíveis, como escolhas de personalização de pratos, opções de pagamento, etc.)
+**5. Complexidade:** Média 
 
 **6. Regras de Negócio:** 
 O cliente deve estar logado na plataforma.
@@ -35,22 +35,21 @@ O endereço de entrega deve estar dentro da área de atendimento do restaurante.
 **Fluxo Principal**
 
 
-![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/1eaaeafd-2702-4aa1-b806-892a649afb6c)
 
-**Fluxo Alternativo** - Escolha de Itens Indisponíveis
-
-![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/9fe4c5ab-3ccf-4a3f-9aa8-cf39a84b5200)
+**Fluxo Alternativo** 
 
 
-**Fluxo de Exceção** - Falha no Processamento do Pagamento
 
-![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/3e8b2eb8-ed1a-4019-a7b5-a2e801b28c99)
+
+**Fluxo de Exceção** 
+
+
 
 
 
 **Regras de Negócio Casos de Uso**
 
-![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/e571beec-cbf5-4cdf-ba5e-ed19417a3b7d)
+
 
 
 
