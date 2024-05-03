@@ -4,23 +4,29 @@
 
 ## Dicionário do modelo
 
-Cliente: Um indivíduo que usa o serviço. Eles escolhem itens do cardápio e fazem um pedido. Eles podem pagar por um pedido e fazer uma avaliação.
+Cliente: Representa o cliente que realiza pedidos. Pode estar envolvido em diversas avaliações e realiza pagamentos.
 
-Cardápio: Conjunto de opções de comida disponíveis para o cliente. Contém pratos principais e sobremesas.
+Avaliação: Refere-se às avaliações ou resenhas que os clientes possam fazer.
 
-Pedido: Uma transação comercial em que o cliente solicita itens do cardápio. Está contido em um item do pedido e está associado a um pagamento.
+Entregador: Esta classe representa a pessoa que realiza as entregas dos pedidos aos clientes.
 
-Entregador: A pessoa que entrega o pedido ao cliente. Eles recebem uma avaliação do cliente.
+Entrega: Detalha a entrega feita pelo entregador ao cliente.
 
-Item do Pedido: Detalhes específicos dos itens que foram pedidos, produzidos pelo restaurante.
+Pedido: Engloba todo o pedido realizado pelo cliente, que pode conter vários itens.
 
-Prato Principal: Um tipo de item de comida que pode ser escolhido no cardápio.
+Item: Um item específico dentro de um pedido. Este pode ser um prato, uma sobremesa ou qualquer outra parte de um menu.
 
-Sobremesa: Um tipo de item de comida que é considerado um prato doce para ser consumido após o prato principal.
+Prato: Específico do menu, refere-se a um prato que pode ser pedido. Está ligado ao restaurante que o produz e faz parte do cardápio.
 
-Restaurante: O local onde a comida é produzida e de onde o pedido é enviado.
+Sobremesa: Similar ao prato, mas específico para sobremesas.
 
-Categoria de Cozinha: Classificação da comida oferecida pelo restaurante, pode ser parte de muitos restaurantes e ter muitos itens associados a ela.
+Cardápio: Representa o cardápio oferecido pelo restaurante, que inclui pratos e sobremesas.
+
+Pagamento: Detalhes do pagamento realizado pelo cliente.
+
+Restaurante: A classe do restaurante que oferece os pratos e sobremesas, organiza os cardápios e recebe pedidos.
+
+Categoria de Cozinha: Representa diferentes estilos ou tipos de culinária que o restaurante oferece.
 
 ## Associações entre as classes
 
