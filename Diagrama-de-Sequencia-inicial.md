@@ -8,59 +8,38 @@
 
 # **Descrição dos Canais**
 
-Canal 1: Cliente
+Criar Conta: O cliente inicia o processo criando uma conta no sistema.
 
-Função: O cliente realiza o processo de login ou criação de conta.   
-Mensagens:
-"solicitarLogin()" — Solicitar login
-"criarConta()" — Criar conta
 
-Canal 2: Interface do Cliente
+Conta Criada com Sucesso: O sistema responde confirmando que a conta foi criada com sucesso.
 
- Função: Recebe as solicitações de login ou criação de conta e encaminha para o sistema de pedidos.       
- Mensagens:
-"validarUsuario()" — Validar usuário
-"registrarUsuario()" — Registrar usuário
 
-Canal 3: Sistema de Pedidos
+Escolhe Restaurante: O cliente seleciona um restaurante no sistema.
 
- Função: Valida as informações de login, recebe os pedidos dos clientes e verifica a disponibilidade do item com o sistema do restaurante.    
- Mensagens:
-"verificarDisponibilidade(idItem)" — Verificar disponibilidade do item
 
-Canal 4: Sistema de Pagamento
+Mostra Cardápio: O sistema exibe o cardápio do restaurante escolhido.
 
- Função: Recebe a solicitação de pagamento do sistema de pedidos, processa o pagamento e retorna a confirmação.   
-  Mensagens:
-"processarPagamento(detalhes)" — Processar detalhes do pagamento
 
-Canal 5: Sistema do Restaurante
+Seleciona Pedido: O cliente escolhe os itens que deseja pedir do cardápio.
 
- Função: Confirma a disponibilidade do item, prepara o pedido e notifica o sistema de pedidos que o pedido está pronto.   
- Mensagens:
-"entregarPedido(idPedido)" — Entregar pedido
 
-Canal 6: Sistema de Entrega
+Mostra Carrinho: O sistema mostra o carrinho de compras atualizado com os itens selecionados.
 
- Função: Recebe o pedido pronto do sistema do restaurante, entrega ao cliente e confirma a entrega para o sistema de pedidos.   
- Mensagens: Normalmente envolve processos de confirmação de entrega, como "confirmarEntrega(idPedido)".
 
-# **Descrição das Ações dos Atores**
+Realiza Pedido: O cliente finaliza o pedido e submete ao sistema.
 
-**Cliente (Clientes)**
 
- Funções: Executa ações desde a criação de conta até a recepção do pedido.
+Envia Pedido: O sistema processa e envia o pedido para o restaurante.
 
- Ações: Criar conta, fazer pedido, rastrear pedido, cancelar pedido, aceitar entrega, receber atualizações do status de entrega.
 
-**Restaurante (Restaurantes)**
+Rastreia Pedido: O cliente pode acompanhar o status do pedido.
 
- Funções: Administra ações desde a aceitação dos pedidos até a atualização de informações do pedido.
 
- Ações: Aceitar pedidos, preparar e enviar pedido, atualizar informações do pedido.
+Mostra Entregador no Mapa: O sistema fornece uma visualização do mapa mostrando a localização do entregador.
 
-**Entregador (Entregador)**
 
- Funções: Realiza ações desde a recepção do pedido até o processamento de reembolsos.
+Envia Código: O sistema envia um código de confirmação ao cliente para receber o pedido.
 
- Ações: Receber pedido, utilizar código de confirmação, processar reembolso.
+
+Recebe Pedido: O cliente recebe o pedido após confirmar o código enviado pelo sistema.
+
