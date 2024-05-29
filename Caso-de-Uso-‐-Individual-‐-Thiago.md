@@ -57,7 +57,7 @@ Regras de Negocio
 
 Caso de Uso em Figma - Cancelar Pedido
 
-![Capturar44](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/55f71cb8-4ac9-42f8-90df-4d3fe7e0870d)
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/40808454/9a1b3ed8-36d6-48a2-bcec-a26984236597)
 
 https://www.figma.com/file/g0rUqBfonoLTvYV0lJg4iD/Untitled?type=design&mode=design&t=gf0XSf7T8Zu0zzGr-0
 
