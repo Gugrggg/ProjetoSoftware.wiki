@@ -7,6 +7,19 @@ Hao Yue Zheng-10408948
 
 https://drive.google.com/file/d/1MIxRTQ5NeNC_54MPCm63pQtaqTGyKn5O/view?usp=sharing
 
+**Atores e Objetos:**
+
+**Ator:**
+Cliente,Entregador
+
+**Objetos de Fronteira:**
+Aplicativo do iFood (Interface de Usuário)
+
+**Objetos Controller:**
+Controller de Pedido,Controller de Pagamento,Objetos de Domínio:,Carrinho,Pedido,Restaurante,Serviço de Pagamento
+
+
+
 
 1.0
 
