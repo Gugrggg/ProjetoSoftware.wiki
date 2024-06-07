@@ -3,7 +3,8 @@
 Hao Yue Zheng-10408948
 
 3.0
-![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/b2b563ad-98bc-4599-a2d0-e96e048ae03a)
+![image](https://github.com/Gugrggg/ProjetoSoftware/assets/125098691/e67ed726-7a3c-4b8d-aeee-e2eb832065ce)
+
 
 
 
